@@ -1,7 +1,9 @@
-import type { NextConfig } from "next";
+const nextConfig = {
+  reactCompiler: true, 
 
-const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    turbopackFileSystemCacheForDev: true,
+  },
 };
 
 export default nextConfig;
